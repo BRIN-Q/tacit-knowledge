@@ -594,8 +594,8 @@ To execute this sequence of calculations, we use a Slurm batch script. Create a 
 #SBATCH --job-name=Silicon_Bands_DOS
 #SBATCH --partition=qdisk
 #SBATCH --nodes=1
-#SBATCH --ntasks=6             # Number of MPI ranks
-#SBATCH --cpus-per-task=2      # OpenMP threads per rank (6 x 2 = 12 cores total)
+#SBATCH --ntasks=4             # Number of MPI ranks
+#SBATCH --cpus-per-task=2      # OpenMP threads per rank (4 x 2 = 8 cores total)
 #SBATCH --time=24:00:00
 
 # bashquasi automatically reads SLURM_CPUS_PER_TASK=2 and sets OMP_NUM_THREADS=2
