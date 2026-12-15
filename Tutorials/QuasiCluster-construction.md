@@ -823,7 +823,7 @@ If later, we want to modify this file, we need not reboot the compute nodes or m
 ```bash
 sudo scontrol reconfigure
 ```
-The main Slurm daemon will immediately re-read the updated configuration file and broadcast the new operational state to all compute daemons. Subsequent job submissions will be automatically distributed to the quietest nodes in the cluster. For now, we should not do the above command yet.
+The main Slurm daemon will immediately re-read the updated configuration file and broadcast the new operational state to all compute daemons. Subsequent job submissions will be automatically distributed to the quietest nodes in the cluster. For now, we should not do the above command yet anyway.
 
 **2. `cgroup.conf`:**
 Create `/clusterfs/config/slurm/cgroup.conf`.

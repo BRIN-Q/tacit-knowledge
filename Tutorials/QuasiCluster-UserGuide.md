@@ -489,6 +489,7 @@ ATOMIC_POSITIONS (alat)
 
 K_POINTS (automatic)
   6 6 6 1 1 1
+
 ```
 
 **File 2: `nscfbands.in`**
@@ -524,6 +525,7 @@ K_POINTS (crystal_b)
   0.500  0.000  0.500  20 
   0.625  0.250  0.625  20 
   1.000  1.000  1.000  0
+
 ```
 
 **File 3: `bands.in`**
@@ -533,6 +535,7 @@ K_POINTS (crystal_b)
   prefix  = 'si'
   filband = 'si.bands'
 /
+
 ```
 
 **File 4: `nscf.in`**
@@ -564,6 +567,7 @@ ATOMIC_POSITIONS (alat)
 
 K_POINTS (automatic)
   18 18 18 1 1 1
+
 ```
 
 **File 5: `dos.in`**
@@ -576,6 +580,7 @@ K_POINTS (automatic)
   Emax    = 15.0
   DeltaE  = 0.05
 /
+
 ```
 
 ---
