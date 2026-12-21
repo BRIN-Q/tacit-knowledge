@@ -1,6 +1,8 @@
 # 2026 Safety Training Instructions - Direct Version
 Created by: Adha Sukma Aji
+
 Contributor: Hamzah Fauzi, Grace Redhyka, Andhika Kiswandhi, Satria Zulkarnaen, and Rahmat Mulyawan
+
 Last Update: 12 Dec 2026
 
 ## Mandatory Safety Guide
