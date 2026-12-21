@@ -419,6 +419,8 @@ Why: Acetone has a flash point of -18 C. It ignites easily. Strong acids may gen
 
 Why: Isopropanol alcohol evaporates easily and forms flammable vapor. Heat, sparks, oxidizers, or strong acids can create fire or reaction hazards.
 
+**New regulation**: Isopropyl alcohol (IPA) can undergo autoxidation, forming flammable peroxides. Preferably, use IPA in the yellow room. Outside the yellow room, use ethanol instead. If IPA must be used elsewhere, minimize its exposure to visible light.
+
 ### 6.5 Toluene
 
 - Treat toluene as a flammable and toxic solvent.
@@ -458,7 +460,7 @@ Why: Strong acids and alkalis cause chemical burns. Eye exposure can cause perma
 - Do not handle HF alone.
 - Do not delay treatment after exposure.
 
-Why: HF penetrates below the skin surface and can damage deep tissue. Pain can increase later, so delayed symptoms do not mean the exposure is safe.
+Why: HF penetrates below the skin surface and can be **deadly**. Pain can increase later, so delayed symptoms do not mean the exposure is safe.
 
 ### 6.8 Concentrated Sulfuric Acid
 
