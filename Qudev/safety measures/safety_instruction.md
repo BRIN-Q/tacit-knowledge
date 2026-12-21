@@ -1,4 +1,4 @@
-# 2026 Safety Training Instructions - Direct Version
+# Safety Training Instructions - Direct Version
 Created by: Adha Sukma Aji
 
 Contributor: Hamzah Fauzi, Grace Redhyka, Andhika Kiswandhi, Satria Zulkarnaen, and Rahmat Mulyawan
@@ -715,5 +715,4 @@ In the event of a near miss, students must take the following actions.
 - Do not resume the experiment until the cause has been identified, corrective actions have been implemented, and permission has been granted by the person in charge of the laboratory.
 
 ---
-**Document prepared for 2026 Safety Training**
 **General Safety Training**
