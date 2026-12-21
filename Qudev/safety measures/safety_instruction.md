@@ -1,5 +1,7 @@
 # 2026 Safety Training Instructions - Direct Version
 Created by: Adha Sukma Aji
+Contributor: Hamzah Fauzi, Grace Redhyka, Andhika Kiswandhi, Satria Zulkarnaen, and Rahmat Mulyawan
+Last Update: 12 Dec 2026
 
 ## Mandatory Safety Guide
 
@@ -445,7 +447,7 @@ Why: Strong acids and alkalis cause chemical burns. Eye exposure can cause perma
 ### 6.7 Hydrofluoric Acid
 
 - Treat hydrofluoric acid as extremely dangerous.
-- Wear protective gloves.
+- Wear protective gloves (butyl rubber gloves).
 - Wear a face shield.
 - Use the blue specialized gloves.
 - Know the HF ointment location before starting.
@@ -487,7 +489,7 @@ Why: Oxidizers and reducers can react violently. Strong acid with acetone, alcoh
 
 - Use sanitation gloves only for hygiene.
 - Do not use sanitation gloves as chemical protection.
-- Use blue specialized gloves for hydrofluoric acid.
+- Use blue specialized butyl gloves for hydrofluoric acid.
 - Use heat-resistant gloves for hot or cold contact.
 - Use nitrile gloves with caution around organic solvents.
 - Remove nitrile gloves immediately after solvent contact.
@@ -582,7 +584,7 @@ Do not treat measurement wiring as low-risk equipment.
 
 ### 9.1 High Voltage Risk
 
-- Treat voltage above 200 V as a lethal hazard.
+- Treat voltage above 50 V as a lethal hazard.
 - Confirm the voltage range before measurement.
 - Keep hands away from energized terminals.
 - Keep the area dry.
@@ -591,7 +593,7 @@ Do not treat measurement wiring as low-risk equipment.
 - Do not work alone during high-voltage measurement.
 - Do not rush wiring changes.
 
-Why: Voltage above 200 V can drive dangerous current through the body. Contact can cause electric shock, burns, loss of muscle control, or death.
+Why: Voltage above 50 V can drive dangerous current through the body. Contact can cause electric shock, burns, loss of muscle control, or death.
 
 ### 9.2 Footwear
 
@@ -678,5 +680,36 @@ Why: Most preventable accidents begin before the experiment starts. A short chec
 
 ---
 
+## 10. Laser
+
+### 1. Accident Prevention (Laser Safety)
+
+- Students must receive a safety briefing before conducting any laser experiment.
+- Ensure that the safety interlock is functioning properly before starting the experiment, if the system is equipped with one.
+- Disabling or bypassing the safety interlock is strictly prohibited.
+- Ensure that the emergency stop button is easily accessible, particularly for high-power laser systems.
+- Wear appropriate laser safety goggles rated for the laser wavelength and the required optical density (OD).
+- Never look directly into the laser beam or its reflections.
+- Avoid wearing watches, rings, or other reflective objects near the laser beam path.
+- Enclose the laser beam path wherever practicable and ensure that an appropriate beam stop is installed at the end of the beam path.
+- Avoid positioning the laser beam at eye level.
+- Use the lowest possible laser power during beam alignment.
+- Switch off the laser or close the shutter before modifying the optical configuration, except during alignment performed in accordance with established safety procedures.
+- Restrict access to authorized personnel during experiments.
+
+### 2. Near-Miss Procedures
+
+A **near miss** is an incident that could have resulted in an accident but did not cause any injury. Examples include a laser beam or its reflection narrowly missing someone's eyes, accidental laser activation, a laser beam deviating from its intended path, or a safety interlock failure that could have resulted in laser exposure.
+
+In the event of a near miss, students must take the following actions.
+
+- Immediately stop the experiment and switch off the laser if it is safe to do so.
+- Alert everyone in the vicinity.
+- Immediately report the incident to their supervisor or the person in charge of the laboratory.
+- If eye exposure to laser radiation is suspected, seek immediate medical examination by an ophthalmologist, even in the absence of pain or visual disturbances.
+- Document the sequence of events leading up to and during the incident.
+- Do not resume the experiment until the cause has been identified, corrective actions have been implemented, and permission has been granted by the person in charge of the laboratory.
+
+---
 **Document prepared for 2026 Safety Training**
 **General Safety Training**
