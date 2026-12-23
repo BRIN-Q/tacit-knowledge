@@ -52,7 +52,7 @@ Basis pengetahuan grup riset BRIN-Q Quantum Device yang mendokumentasikan prosed
 
 ### Safety
 - [2026 Safety Training Instructions](Qudev/safety%20measures/safety_instruction.md) — Panduan keselamatan lengkap mencakup gas berbahaya, kriogenik, penanganan bahan kimia, dan keselamatan listrik.
-
+- [Panduan Keselamatan Singkat Ruang Gelap](Qudev/safety%20measures/pedoman-keselamatan-lab-optik-versi-singkat.md) — Panduan keselamatan singkat bekerja di ruang gelap lab optik.
 ### Kode Pengukuran
 - [Python — T1 Measurements](Qudev/codes/Python/T1_Measurements/)
 - [Python — Keithley 2450 (FET & IV)](Qudev/codes/Python/Keithley_2450/)
