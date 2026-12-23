@@ -22,7 +22,7 @@ Dec 23, 2026 · @Grace
 1. Jangan menatap berkas atau ujung serat, walaupun memakai kacamata laser.
 2. Jangan melepas serat atau menyentuh optik saat berkas menyala.
 3. Jangan menganggap AOM sebagai penutup berkas. Cahaya masih bisa lolos.
-4. Jangan menyalakan RF tanpa AOM atau beban 50 Ω terpasang.
+4. Jangan menyalakan RF driver tanpa AOM atau beban 50 Ω terpasang.
 5. Jangan membuka penutup alat atau mematikan *interlock*.
 
 ## Laser
@@ -45,7 +45,7 @@ Dec 23, 2026 · @Grace
 
 | Alat | Ingat |
 | --- | --- |
-| Driver RF dan AOM | Sambungkan AOM dahulu, RF menyala terakhir. Matikan RF sebelum melepas kabel |
+| Driver RF dan AOM | Sambungkan AOM dahulu, RF driver menyala terakhir. Matikan RF sebelum melepas kabel |
 | Function generator | Periksa amplitudo, *offset*, dan beban 50 Ω di osiloskop sebelum disambung ke driver |
 | Catu daya | Atur tegangan dan batas arus dengan *output* dalam keadaan mati. Periksa polaritas |
 | Osiloskop | Masukan 50 Ω maksimum 5 V RMS |
