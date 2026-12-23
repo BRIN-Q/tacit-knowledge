@@ -9,7 +9,8 @@ Dec 23, 2026 · @Grace
 | Hubungi | Nomor |
 | --- | --- |
 | Ambulans dan darurat medis | **119** |
-| Kepala lab | Andhika Oxalion K |
+| Kepala lab | Andhika O. Kiswandhi |
+| Supervisor | Grace G. Redhyka |
 | Keamanan dan pemadam | **113** |
 | Rumah sakit dengan dokter mata | 021-29432030 (Hermina UGD) |
 
