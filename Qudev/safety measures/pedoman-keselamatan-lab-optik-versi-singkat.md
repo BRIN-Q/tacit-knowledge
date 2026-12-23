@@ -2,7 +2,7 @@
 
 Dec 23, 2026 · @Grace
 
-**LASER KELAS 3B · 532 nm · maksimum 20 mW · kacamata OD ≥ 2,2 pada 532 nm.** Berkas langsung dan pantulannya dapat merusak retina secara permanen. Draf ini perlu disetujui LSO atau K3 sebelum ditempel. Penjelasan dan sumber ada di versi lengkap.
+**LASER KELAS 3B · 532 nm · maksimum 20 mW · kacamata OD ≥ 2,2 pada 532 nm.** Berkas langsung dan pantulannya dapat merusak retina secara permanen. Penjelasan dan sumber ada di versi lengkap (under construction).
 
 ## Darurat
 
@@ -32,7 +32,7 @@ Dec 23, 2026 · @Grace
 - Beri tahu semua orang sebelum menyalakan laser. Nyalakan tanda di pintu.
 - Untuk alignment dengan lampu ruangan menyala pastikan daya serendah mungkin, sebaiknya ≤ 1 mW.
 - Tutup berkas sebelum memasang, menggeser, atau mengambil optik.
-- Lihat berkas hanya pada kartu yang tidak mengilap atau lewat kamera.
+- Lihat berkas hanya pada kartu yang tidak mengkilap atau lewat kamera.
 
 ## Ruang gelap
 
